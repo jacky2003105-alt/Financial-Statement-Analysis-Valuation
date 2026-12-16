@@ -17,6 +17,9 @@
 | Value per Share | 每股價值與估值敘事（第九週，VP1_67：現金、交叉持股、選擇權稀釋、敘事與數字） | 50 |
 | Multiples | 倍數法與相對評價（第九、十週，VP2_1：PE、PEG、PBV、EV/EBITDA、EV/Sales，附六題課堂練習與 Alder 綜合題） | 60 |
 | Applying Multiples | 倍數法的應用（VP2_2：可比公司、控制差異、迴歸預測倍數；老師下週講） | 51 |
+| Residual Income & Acquisitions | 剩餘收益（RI、EVA）與併購評價（第十五週，VP3_3） | 27 |
+| Final Review | 期末複習：期末考資訊（12/21）、整門課一張地圖、五個想法 | 9 |
+| Exam Practice Bank | 考前題庫：各章講義最後的練習題、作業一、作業二，一題一頁，可先看概念重點、連回簡報頁 | 123 |
 
 第四週停課，所以沒有該週單元。
 
